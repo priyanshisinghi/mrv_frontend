@@ -1,11 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-
-const highlightStats = [
-  { label: 'Total CO₂ Captured', value: '30,946 MT' },
-  { label: 'Stored Permanently', value: '26,304 MT' },
-  { label: 'MRV Score', value: '76 / 100' },
-]
+import image from '../assets/image.png'
 
 const Login = () => {
   const navigate = useNavigate()
@@ -64,17 +59,7 @@ const Login = () => {
       </section>
 
       <aside className="auth-panel">
-        <p className="panel-heading">Live Carbon Intelligence</p>
-        <h2>Stay ahead with verified MRV insights.</h2>
-        <ul className="highlight-list">
-          {highlightStats.map((item) => (
-            <li key={item.label}>
-              <p className="highlight-value">{item.value}</p>
-              <p className="muted">{item.label}</p>
-            </li>
-          ))}
-        </ul>
-        <p className="muted">Data refreshed every 5 minutes across all registered sites.</p>
+        <img src={image} alt="CO2 Emissions" />
       </aside>
     </div>
   )
